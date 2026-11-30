@@ -1,6 +1,8 @@
 # Merhaba GitHub
 Bu depo, GitHub’ı öğrenirken oluşturduğum ilk depo.
 
+![SAU LOGO](sau.jpg)
+
 ## Hakkımda
 - **Bölüm:** ...
 - **En çok merak ettiğim konu:** ...
